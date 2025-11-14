@@ -143,7 +143,6 @@
 )
 
 ;; Public functions
-
 ;; Process payment with automatic tax withholding
 (define-public (process-payment (amount uint))
     (let
