@@ -272,7 +272,6 @@
         )
     )
 )
-
 ;; Withdraw collected taxes (tax authority only)
 (define-public (withdraw-taxes (amount uint))
     (begin
