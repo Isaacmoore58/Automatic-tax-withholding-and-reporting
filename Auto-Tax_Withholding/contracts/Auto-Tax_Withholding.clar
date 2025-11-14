@@ -47,7 +47,6 @@
         finalized: bool
     }
 )
-
 ;; Track individual tax records per user per period
 (define-map user-period-tax
     { user: principal, period: uint }
