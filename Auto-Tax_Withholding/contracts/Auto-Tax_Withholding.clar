@@ -123,7 +123,6 @@
         )
     )
 )
-
 (define-private (update-user-period-tax (user principal) (period uint) (amount uint) (tax uint))
     (let
         (
