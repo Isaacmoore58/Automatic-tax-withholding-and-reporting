@@ -242,7 +242,6 @@
         (ok true)
     )
 )
-
 ;; Owner-only: Revoke reporter authorization
 (define-public (revoke-reporter (reporter principal))
     (begin
