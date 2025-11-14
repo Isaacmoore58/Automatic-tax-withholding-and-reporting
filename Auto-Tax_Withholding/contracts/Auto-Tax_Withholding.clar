@@ -189,7 +189,6 @@
         })
     )
 )
-
 ;; Owner-only: Update tax rate
 (define-public (set-tax-rate (new-rate uint))
     (begin
